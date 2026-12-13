@@ -2,8 +2,8 @@
   "schema": 1,
   "status": "ok",
   "trackedCount": 20,
-  "lastAttemptAt": "2026-12-12T05:53:51Z",
-  "lastSuccessAt": "2026-12-12T05:53:51Z",
+  "lastAttemptAt": "2026-12-13T04:30:52Z",
+  "lastSuccessAt": "2026-12-13T04:30:52Z",
   "source": "Roblox public games API, sampled at collection time; not a daily average",
   "games": [
     {
@@ -13,11 +13,11 @@
       "placeId": 136468592163527,
       "universeId": 10771507608,
       "gameUrl": "https://www.roblox.com/games/136468592163527",
-      "playing": 536,
-      "visits": 36100437,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -35.2,
-      "changePreviousPercent": 24.1,
+      "playing": 768,
+      "visits": 36185252,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": -3.2,
+      "changePreviousPercent": 43.3,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -388,6 +388,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 536,
           "visits": 36100437
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 768,
+          "visits": 36185252
         }
       ]
     },
@@ -398,11 +403,11 @@
       "placeId": 95168737547508,
       "universeId": 10769315427,
       "gameUrl": "https://www.roblox.com/games/95168737547508",
-      "playing": 3322,
-      "visits": 54131965,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -18.3,
-      "changePreviousPercent": 46.4,
+      "playing": 3003,
+      "visits": 54352086,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": -33.9,
+      "changePreviousPercent": -9.6,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -773,6 +778,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 3322,
           "visits": 54131965
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 3003,
+          "visits": 54352086
         }
       ]
     },
@@ -783,11 +793,11 @@
       "placeId": 71335623205843,
       "universeId": 10770284142,
       "gameUrl": "https://www.roblox.com/games/71335623205843",
-      "playing": 2268,
-      "visits": 46311632,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -14.1,
-      "changePreviousPercent": 25.1,
+      "playing": 2737,
+      "visits": 46701637,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": 4.3,
+      "changePreviousPercent": 20.7,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -1158,6 +1168,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 2268,
           "visits": 46311632
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 2737,
+          "visits": 46701637
         }
       ]
     },
@@ -1168,11 +1183,11 @@
       "placeId": 117734411290994,
       "universeId": 10771997908,
       "gameUrl": "https://www.roblox.com/games/117734411290994",
-      "playing": 1314,
-      "visits": 64977440,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -28.6,
-      "changePreviousPercent": 42.7,
+      "playing": 1458,
+      "visits": 65177939,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": -16.6,
+      "changePreviousPercent": 11.0,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -1543,6 +1558,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 1314,
           "visits": 64977440
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 1458,
+          "visits": 65177939
         }
       ]
     },
@@ -1553,11 +1573,11 @@
       "placeId": 82146707127797,
       "universeId": 10769621465,
       "gameUrl": "https://www.roblox.com/games/82146707127797",
-      "playing": 439,
-      "visits": 25135893,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -45.3,
-      "changePreviousPercent": 99.5,
+      "playing": 522,
+      "visits": 25200581,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": -28.6,
+      "changePreviousPercent": 18.9,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -1928,6 +1948,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 439,
           "visits": 25135893
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 522,
+          "visits": 25200581
         }
       ]
     },
@@ -1938,11 +1963,11 @@
       "placeId": 91673151576922,
       "universeId": 10770879065,
       "gameUrl": "https://www.roblox.com/games/91673151576922",
-      "playing": 26,
-      "visits": 22193755,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -25.7,
-      "changePreviousPercent": 44.4,
+      "playing": 28,
+      "visits": 22204949,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": -36.4,
+      "changePreviousPercent": 7.7,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -2313,6 +2338,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 26,
           "visits": 22193755
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 28,
+          "visits": 22204949
         }
       ]
     },
@@ -2323,11 +2353,11 @@
       "placeId": 109440485612336,
       "universeId": 10769484703,
       "gameUrl": "https://www.roblox.com/games/109440485612336",
-      "playing": 1711,
-      "visits": 28959187,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": 9.7,
-      "changePreviousPercent": 43.3,
+      "playing": 1886,
+      "visits": 29121892,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": 8.4,
+      "changePreviousPercent": 10.2,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -2698,6 +2728,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 1711,
           "visits": 28959187
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 1886,
+          "visits": 29121892
         }
       ]
     },
@@ -2708,11 +2743,11 @@
       "placeId": 112232726743887,
       "universeId": 10768891670,
       "gameUrl": "https://www.roblox.com/games/112232726743887",
-      "playing": 652,
-      "visits": 39663692,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -72.0,
-      "changePreviousPercent": 10.1,
+      "playing": 1026,
+      "visits": 39868296,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": -50.6,
+      "changePreviousPercent": 57.4,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -3083,6 +3118,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 652,
           "visits": 39663692
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 1026,
+          "visits": 39868296
         }
       ]
     },
@@ -3093,11 +3133,11 @@
       "placeId": 100047964036957,
       "universeId": 10770568427,
       "gameUrl": "https://www.roblox.com/games/100047964036957",
-      "playing": 667,
-      "visits": 14645272,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": 138.2,
-      "changePreviousPercent": -51.2,
+      "playing": 773,
+      "visits": 14760337,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": 226.2,
+      "changePreviousPercent": 15.9,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -3223,6 +3263,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 667,
           "visits": 14645272
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 773,
+          "visits": 14760337
         }
       ]
     },
@@ -3233,11 +3278,11 @@
       "placeId": 79726149410614,
       "universeId": 10770254650,
       "gameUrl": "https://www.roblox.com/games/79726149410614",
-      "playing": 2649,
-      "visits": 29313312,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -50.6,
-      "changePreviousPercent": 30.7,
+      "playing": 4272,
+      "visits": 29715638,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": 4.0,
+      "changePreviousPercent": 61.3,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -3608,6 +3653,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 2649,
           "visits": 29313312
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 4272,
+          "visits": 29715638
         }
       ]
     },
@@ -3618,11 +3668,11 @@
       "placeId": 119101118479978,
       "universeId": 10769835283,
       "gameUrl": "https://www.roblox.com/games/119101118479978",
-      "playing": 4157,
-      "visits": 25348855,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -23.2,
-      "changePreviousPercent": 4.5,
+      "playing": 4420,
+      "visits": 25568337,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": -24.3,
+      "changePreviousPercent": 6.3,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -3993,6 +4043,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 4157,
           "visits": 25348855
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 4420,
+          "visits": 25568337
         }
       ]
     },
@@ -4003,11 +4058,11 @@
       "placeId": 70650894743738,
       "universeId": 10769957062,
       "gameUrl": "https://www.roblox.com/games/70650894743738",
-      "playing": 888,
-      "visits": 45744273,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -42.7,
-      "changePreviousPercent": 22.3,
+      "playing": 916,
+      "visits": 45829877,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": -36.9,
+      "changePreviousPercent": 3.2,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -4378,6 +4433,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 888,
           "visits": 45744273
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 916,
+          "visits": 45829877
         }
       ]
     },
@@ -4388,11 +4448,11 @@
       "placeId": 83948710348121,
       "universeId": 10769808534,
       "gameUrl": "https://www.roblox.com/games/83948710348121",
-      "playing": 585,
-      "visits": 9672582,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -14.6,
-      "changePreviousPercent": 4.8,
+      "playing": 741,
+      "visits": 9718024,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": -11.2,
+      "changePreviousPercent": 26.7,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -4763,6 +4823,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 585,
           "visits": 9672582
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 741,
+          "visits": 9718024
         }
       ]
     },
@@ -4773,11 +4838,11 @@
       "placeId": 81688312343760,
       "universeId": 10769420234,
       "gameUrl": "https://www.roblox.com/games/81688312343760",
-      "playing": 8299,
-      "visits": 82557534,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": 20.5,
-      "changePreviousPercent": 41.8,
+      "playing": 13481,
+      "visits": 84293872,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": 63.2,
+      "changePreviousPercent": 62.4,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -5148,6 +5213,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 8299,
           "visits": 82557534
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 13481,
+          "visits": 84293872
         }
       ]
     },
@@ -5158,11 +5228,11 @@
       "placeId": 127270254210112,
       "universeId": 10378493761,
       "gameUrl": "https://www.roblox.com/games/127270254210112",
-      "playing": 364,
-      "visits": 19032895,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -20.9,
-      "changePreviousPercent": 56.9,
+      "playing": 394,
+      "visits": 19139995,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": -3.2,
+      "changePreviousPercent": 8.2,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -5533,6 +5603,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 364,
           "visits": 19032895
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 394,
+          "visits": 19139995
         }
       ]
     },
@@ -5543,11 +5618,11 @@
       "placeId": 125866884667103,
       "universeId": 10770628276,
       "gameUrl": "https://www.roblox.com/games/125866884667103",
-      "playing": 2954,
-      "visits": 23159906,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -6.6,
-      "changePreviousPercent": 21.9,
+      "playing": 3113,
+      "visits": 23410440,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": 7.2,
+      "changePreviousPercent": 5.4,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -5918,6 +5993,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 2954,
           "visits": 23159906
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 3113,
+          "visits": 23410440
         }
       ]
     },
@@ -5928,11 +6008,11 @@
       "placeId": 113742027864370,
       "universeId": 10766468833,
       "gameUrl": "https://www.roblox.com/games/113742027864370",
-      "playing": 748,
-      "visits": 26218068,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -46.8,
-      "changePreviousPercent": 9.0,
+      "playing": 562,
+      "visits": 26277720,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": -57.8,
+      "changePreviousPercent": -24.9,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -6303,6 +6383,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 748,
           "visits": 26218068
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 562,
+          "visits": 26277720
         }
       ]
     },
@@ -6313,11 +6398,11 @@
       "placeId": 76678170614451,
       "universeId": 10770466814,
       "gameUrl": "https://www.roblox.com/games/76678170614451",
-      "playing": 623,
-      "visits": 14138548,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -6.2,
-      "changePreviousPercent": 65.7,
+      "playing": 757,
+      "visits": 14191370,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": 18.1,
+      "changePreviousPercent": 21.5,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -6688,6 +6773,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 623,
           "visits": 14138548
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 757,
+          "visits": 14191370
         }
       ]
     },
@@ -6698,11 +6788,11 @@
       "placeId": 92696280499166,
       "universeId": 10771800287,
       "gameUrl": "https://www.roblox.com/games/92696280499166",
-      "playing": 186,
-      "visits": 14142496,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -53.3,
-      "changePreviousPercent": 17.7,
+      "playing": 257,
+      "visits": 14195370,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": -25.9,
+      "changePreviousPercent": 38.2,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -7073,6 +7163,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 186,
           "visits": 14142496
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 257,
+          "visits": 14195370
         }
       ]
     },
@@ -7083,11 +7178,11 @@
       "placeId": 139611482808453,
       "universeId": 10770197883,
       "gameUrl": "https://www.roblox.com/games/139611482808453",
-      "playing": 956,
-      "visits": 13567564,
-      "sampledAt": "2026-12-12T05:53:51Z",
-      "change7dPercent": -32.8,
-      "changePreviousPercent": 47.3,
+      "playing": 1439,
+      "visits": 13722984,
+      "sampledAt": "2026-12-13T04:30:52Z",
+      "change7dPercent": -2.7,
+      "changePreviousPercent": 50.5,
       "history": [
         {
           "at": "2026-11-02T03:32:35Z",
@@ -7363,6 +7458,11 @@
           "at": "2026-12-12T05:53:51Z",
           "playing": 956,
           "visits": 13567564
+        },
+        {
+          "at": "2026-12-13T04:30:52Z",
+          "playing": 1439,
+          "visits": 13722984
         }
       ]
     }
@@ -7370,9 +7470,9 @@
   "analysis": {
     "headline": "20 tracked experiences checked — MOUSE leads this snapshot",
     "points": [
-      "MOUSE had 8,299 concurrent players at the latest collection time. This is an instantaneous reading, not a daily average.",
-      "Seven-day matched-snapshot leader: Fart Together (138.2% higher than a reading at roughly the same time seven days earlier). This is observational momentum, not proof of long-term retention.",
-      "Among the tracked games with matched histories, Co-op & social averaged +24.4% across 5 games. This is not a market-wide genre growth rate.",
+      "MOUSE had 13,481 concurrent players at the latest collection time. This is an instantaneous reading, not a daily average.",
+      "Seven-day matched-snapshot leader: Fart Together (226.2% higher than a reading at roughly the same time seven days earlier). This is observational momentum, not proof of long-term retention.",
+      "Among the tracked games with matched histories, Co-op & social averaged +51.6% across 5 games. This is not a market-wide genre growth rate.",
       "The archived ChatGPT research reports are not automatically imported. This panel uses rules applied to Roblox public API readings."
     ]
   },
